@@ -1,0 +1,18 @@
+# Datasets
+dataset/
+
+# Python environment
+venv/
+__pycache__/
+*.py[cod]
+
+# Secrets
+.env
+
+# Model checkpoints & experiment outputs
+*.ckpt
+*.pth
+experiments/results/
+
+# Frontend dependencies
+frontend/node_modules/
